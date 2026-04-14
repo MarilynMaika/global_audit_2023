@@ -6,7 +6,7 @@
 ---
 
 ## Introduction
-This project is an advanced data science investigation into the socio-economic and demographic drivers of global longevity. By moving beyond simple correlations, we utilize a **Hybrid Modeling Strategy** to decode the complex "DNA" of national success. This audit serves as a diagnostic tool to understand why certain nations outperform their economic brackets while others struggle despite significant resources. 
+This project is a data science investigation into the socio-economic and demographic drivers of global longevity. By moving beyond simple correlations, we utilize a **Hybrid Modeling Strategy** to decode the complex structure of national success. This audit serves as a diagnostic tool to understand why certain nations outperform their economic brackets while others struggle despite significant resources. 
 
 ## The Dataset: A 2023 Snapshot
 **Source:** [World Data 2023 (Kaggle)](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023)  
