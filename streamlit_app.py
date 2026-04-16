@@ -28,11 +28,11 @@ def get_data():
 df = get_data()
 
 # --- SIDEBAR: NAVIGATION & FILTERS ---
-st.sidebar.title("🌍 Global Audit Navigation")
-page = st.sidebar.radio("Go to:", ["🏠 Home & EDA", "🧬 Multivariate Analysis", "🗺️ Spatial Regression", "🔮 ML Predictor"])
+st.sidebar.title("Global Audit Navigation")
+page = st.sidebar.radio("Go to:", ["🏠 Home & EDA", "Multivariate Analysis", " Spatial Regression", " ML Predictor"])
 
 st.sidebar.divider()
-st.sidebar.header("🔍 Global Filters")
+st.sidebar.header("Global Filters")
 
 # 1. Filter by Language
 
@@ -64,7 +64,7 @@ df_filtered = df[mask]
 
 # --- PAGE 1: HOME & EDA ---
 if page == "🏠 Home & EDA":
-    st.title("🌍 Global Quality of Life & Sustainability Audit")
+    st.title(" Global Quality of Life & Sustainability Audit")
     
     st.markdown("""
     ### Welcome to the 2026 World Audit
@@ -89,7 +89,7 @@ if page == "🏠 Home & EDA":
     st.divider()
 
     # SECTION 2: EDA VISUALIZATIONS
-    st.subheader("📊 Exploratory Data Stories")
+    st.subheader("Exploratory Data Stories")
     
     eda_col1, eda_col2 = st.columns(2)
 
@@ -106,7 +106,7 @@ if page == "🏠 Home & EDA":
         st.plotly_chart(fig2, use_container_width=True)
 
     # SECTION 3: CORRELATION HEATMAP
-    st.subheader("🔗 How Indicators Connect")
+    st.subheader(" How Indicators Connect")
     # Only use numeric columns for the correlation
     numeric_cols = df_filtered.select_dtypes(include=['float64', 'int64']).columns
     corr_matrix = df_filtered[numeric_cols].corr()
@@ -122,9 +122,9 @@ if page == "🏠 Home & EDA":
     st.plotly_chart(fig_heat, use_container_width=True)
 
 # Temporary Placeholders for other pages
-elif page == "🧬 Multivariate Analysis":
+elif page == "Multivariate Analysis":
 
-    st.title("🧬 Multivariate Analysis: The National DNA")
+    st.title("Multivariate Analysis: The National DNA")
     st.markdown("""
     This section reduces 35+ variables into dominant 'Factors' and 'Clusters' 
     to see how nations truly relate beyond geography.
@@ -145,7 +145,7 @@ elif page == "🧬 Multivariate Analysis":
     with tab1:
         st.subheader("Principal Component Analysis (PCA)")
             # 1. The Interpretation Guide
-        with st.expander("💡 How to decode the 'National DNA'"):
+        with st.expander("How to decode the 'National DNA'"):
             st.markdown("""
             **The Big Picture:** This plot squashes 35+ dimensions into just two. It's like taking a 3D object and looking at its shadow to understand its shape.
             
@@ -173,13 +173,13 @@ elif page == "🧬 Multivariate Analysis":
                              title=f"PCA: Explaining {pca.explained_variance_ratio_.sum():.2%} Variance",
                              template="plotly_dark", color_discrete_sequence=['#00d4ff'])
         st.plotly_chart(fig_pca, use_container_width=True)
-        st.info("💡 PC1 often represents 'Industrial Power', while PC2 represents 'Quality of Life'.")
+        st.info(" PC1 often represents 'Industrial Power', while PC2 represents 'Quality of Life'.")
 
     with tab2:
         st.subheader("K-Means: The Four Profiles of Nations")
         
         # 1. The Interpretation Guide
-        with st.expander("💡 How to decode the 'Four Profiles'"):
+        with st.expander(" How to decode the 'Four Profiles'"):
             st.markdown("""
             **The Archetypes:** We forced the AI to group countries into 4 distinct "Families" based on all 35+ indicators simultaneously.
             
@@ -219,7 +219,7 @@ elif page == "🧬 Multivariate Analysis":
     with tab3:
         st.subheader("Factor Analysis: Hidden Drivers")
         # 1. The "Secret Sauce" Interpretation Guide
-        with st.expander("💡 How to decode the 'Hidden Drivers'"):
+        with st.expander("How to decode the 'Hidden Drivers'"):
             st.markdown("""
             **The Secret Sauce:** This reveals the "Latent Forces" moving the world—hidden patterns that link seemingly unrelated variables.
             
@@ -241,11 +241,11 @@ elif page == "🧬 Multivariate Analysis":
         fig_fa.update_layout(xaxis_title="Latent Factors", yaxis_title="Original Indicators")
         
     st.plotly_chart(fig_fa, use_container_width=True)
-elif page == "🗺️ Spatial Regression":
+elif page == "Spatial Regression":
     st.info("Interactive Maps Section.")
-    st.title("🗺️ Spatial Regression: Does Geography Matter?")
+    st.title("Spatial Regression: Does Geography Matter?")
     
-    with st.expander("💡 Understanding Spatial Spillovers"):
+    with st.expander("Understanding Spatial Spillovers"):
         st.markdown("""
         **The Core Idea:** Tobler's First Law of Geography states: *"Everything is related to everything else, but near things are more related than distant things."*
         
