@@ -29,8 +29,15 @@ df = get_data()
 
 # --- SIDEBAR: NAVIGATION & FILTERS ---
 st.sidebar.title("Global Audit Navigation")
-page = st.sidebar.radio("Go to:", ["🏠 Home & EDA", "Multivariate Analysis", " Spatial Regression", " ML Predictor"])
-
+page = st.sidebar.radio(
+    "Go to:",
+    [
+        "🏠 Home & EDA",
+        "Multivariate Analysis",
+        "Spatial Regression",
+        "🔮 ML Predictor"
+    ]
+)
 st.sidebar.divider()
 st.sidebar.header("Global Filters")
 
@@ -67,7 +74,7 @@ if page == "🏠 Home & EDA":
     st.title(" Global Quality of Life & Sustainability Audit")
     
     st.markdown("""
-    ### Welcome to the 2026 World Audit
+    ### Welcome to the 2023 World Audit
     This dashboard provides a deep-dive into the indicators that define national success. 
     Use the **Sidebar Filters** to narrow down your analysis by region or demographics.
     """)

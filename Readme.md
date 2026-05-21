@@ -6,7 +6,7 @@
 ---
 
 ## Introduction
-This project is a data science investigation into the socio-economic and demographic drivers of global longevity. By moving beyond simple correlations, we utilize a **Hybrid Modeling Strategy** to decode the complex structure of national success. This audit serves as a diagnostic tool to understand why certain nations outperform their economic brackets while others struggle despite significant resources. 
+This project is a data science investigation into the socio-economic and demographic drivers of global longevity. By moving beyond simple correlations, we utilize a **Hybrid Modeling Strategy** to decode the complex structure of national success. This audit serves as a diagnostic tool to understand why certain nations outperform their economic brackets while others struggle despite significant resources.
 
 ## The Dataset: A 2023 Snapshot
 **Source:** [World Data 2023 (Kaggle)](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023)  
@@ -41,6 +41,7 @@ To build a reliable "What-If" engine, we conducted a model tournament using **5-
 * **Hybrid Selection Strategy:** Used a **Random Forest** scout to perform **Recursive Feature Elimination (RFE)**, pruning the data down to the high-signal "Elite Six" and avoiding the "Curse of Dimensionality."
 * **The Winning Model:** **K-Nearest Neighbors (KNN)** emerged as the champion ($R^2 = 0.8569$), confirming that the most accurate way to predict a nation's future is to analyze its statistical peer groups.
 
+**
 ---
 
 ## Results and Conclusions
@@ -71,5 +72,5 @@ Missing `Minimum Wage` data for 45 countries highlights a gap in capturing the *
 ### 3. Qualitative & Environmental Dimensions
 Our model is purely quantitative. It lacks data on **Dietary Habits**, **Social Cohesion**, and **Air Quality Index (AQI)**. Merging this audit with qualitative "Well-being" scores and climate vulnerability indices would provide a more holistic view of national thriving.
 
-
+The detailed workflow can be found in the jupyter notebook  file
 Link to streamlit app: https://globalaudit2023-x3afmd7gqbpmvtkwhx6c9a.streamlit.app/
