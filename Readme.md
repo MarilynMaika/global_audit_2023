@@ -70,3 +70,6 @@ Missing `Minimum Wage` data for 45 countries highlights a gap in capturing the *
 
 ### 3. Qualitative & Environmental Dimensions
 Our model is purely quantitative. It lacks data on **Dietary Habits**, **Social Cohesion**, and **Air Quality Index (AQI)**. Merging this audit with qualitative "Well-being" scores and climate vulnerability indices would provide a more holistic view of national thriving.
+
+
+Link to streamlit app: https://globalaudit2023-x3afmd7gqbpmvtkwhx6c9a.streamlit.app/
